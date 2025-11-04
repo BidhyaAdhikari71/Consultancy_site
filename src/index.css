@@ -1,0 +1,13 @@
+section {
+  padding: 50px;
+  background-color: #f4f8ff; 
+}
+
+h1, h2, h3 {
+  color: #1a3a6b; 
+}
+
+p {
+  color: #34495e;
+  line-height: 1.6;
+}
