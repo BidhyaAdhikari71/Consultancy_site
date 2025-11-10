@@ -10,6 +10,7 @@ const Contact = () => {
             Get in touch for consultation, admissions guidance, or any questions
             about studying abroad. We’re here to help you make your dreams a reality!
           </p>
+
         </div>
         <div className="contact-form-container">
           <form className="contact-form">

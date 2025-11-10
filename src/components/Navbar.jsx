@@ -1,37 +1,21 @@
-import React, { useState } from "react";
+import React from "react";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
-  const [dropdownOpen, setDropdownOpen] = useState(false);
 
   return (
     <nav className="navbar">
       <div className="logo">EduGlobe</div>
       <div className="nav-links">
-        <a href="#home">Home</a>
-
-        <div
-          className="dropdown"
-          onMouseEnter={() => setDropdownOpen(true)}
-          onMouseLeave={() => setDropdownOpen(false)}
-        >
-          <button className="dropbtn">
-            Test Preparation ▾
-          </button>
-          {dropdownOpen && (
-            <div className="dropdown-content">
-              <a href="#ielts">IELTS</a>
-              <a href="#pte">PTE</a>
-              <a href="#sat">SAT</a>
-            </div>
-          )}
-        </div>
-
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <Link to="/" onClick={() => window.scrollTo(0, 0)}>
+        Home
+        </Link>
+        <Link to="/testpreparation">Test Preparation</Link>
+        <Link to="/about">About</Link>
+        <Link to="/contact">Contact</Link>
       </div>
     </nav>
   );
 };
 
 export default Navbar;
-
